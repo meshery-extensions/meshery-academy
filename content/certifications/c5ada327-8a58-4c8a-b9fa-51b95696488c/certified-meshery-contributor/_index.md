@@ -34,7 +34,7 @@ competencies:
   - title: "Contributing to Meshery CLI"
     percentage: 20
     items:
-      - "Knowledgable of user-centered command design principles."
+      - "Knowledgeable of user-centered command design principles."
       - "Approach to end-to-end testing (BATS)."
       - "Various command categories and their purposes and knowledge of Cobra (Go)."
 
