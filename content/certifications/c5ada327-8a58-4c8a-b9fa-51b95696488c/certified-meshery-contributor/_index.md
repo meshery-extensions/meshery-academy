@@ -106,7 +106,7 @@ prerequisiteKnowledge:
     - title: "Schema-Driven UI Development in Meshery"
       link: "https://docs.meshery.io/project/contributing/contributing-ui-schemas"
     - title: "Contributing to Meshery UI - Sistent"
-      link: "https://docs.meshery.io/project/contributing/contributing-ui-sistent"
+      link: "https://docs.meshery.io/project/contributing/ui/sistent/"
     - title: "Contributing to Meshery UI End-to-End Tests"
       link: "https://docs.meshery.io/project/contributing/contributing-ui-tests"
     - title: "Contributing to Meshery UI - Dashboard Widgets"
