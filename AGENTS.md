@@ -149,7 +149,7 @@ The Certified Meshery Contributor Certification recognizes individuals who have 
 - [Meshery CLI Contributing Guidelines](/project/contributing/contributing-cli-guide) - Design principles and code conventions.
 - [Contributing to Model Components](/project/contributing/contributing-components) - How to contribute to Meshery Model Components
 - [Contributing to Model Relationships](/project/contributing/contributing-relationships) - How to contribute to Meshery Models Relationships, Policies...
-- [Contributing to Models Quick Start](/project/contributing/contributing-models-quick-start) - A no-fluff guide to creating your own Meshery Models quickly.
+- [Contributing to Models Quick Start](/project/contributing/models/contributing-models-quick-start/) - A no-fluff guide to creating your own Meshery Models quickly.
 - [Contributing to Models](/project/contributing/contributing-models) - How to contribute to Meshery Models, Components, Relationships, Policies...
 - [Contributing to Meshery Policies](/project/contributing/contributing-policies) - How to contribute to Meshery Policies
 - [Contributing to Meshery Schemas](/project/contributing/contributing-schemas) - How to contribute to Meshery Schemas
