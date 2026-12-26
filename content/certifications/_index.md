@@ -3,7 +3,7 @@ title: Certifications
 description:
 linkTitle: Certifications
 
-# tells hugo that this section is of type learning-path ( to use appropiate templates )
+# tells hugo that this section is of type learning-path ( to use appropriate templates )
 type: certification
 cascade: # tells hugo to set this as default type for all children content in this section
     type: certification
