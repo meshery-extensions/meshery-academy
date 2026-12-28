@@ -339,7 +339,7 @@ questions:
         text: "It reduces liability to Meshery's stability by avoiding potential bugs in extended components."
         isCorrect: true
       - id: "c"
-        text: "It forces the extension's source code to be open source."
+        text: "It does not require the extension's source code to be open source."
         isCorrect: true
       - id: "d"
         text: "It enables the Remote Provider to implement gRPC communication."
@@ -414,7 +414,7 @@ questions:
       - id: "d"
         text: "It is saved to a local file and automatically reloaded."
   - id: "q31"
-    text: "In order to collaborate in real-time, users must be logged into the same Meshery Server."
+    text: "Which capability of the Remote Provider extensibility framework delivers out-of-tree ReactJS components to Meshery users?"
     type: "single-answer"
     marks: 2
     options:
@@ -588,7 +588,6 @@ questions:
         isCorrect: true
       - id: "c"
         text: "Subscriptions (watching for data changes)"
-        isCorrect: true
       - id: "d"
         text: "Introspection (schema discovery)"
   - id: "q44"
@@ -672,7 +671,7 @@ questions:
       - id: "false"
         text: "False"
   - id: "q50"
-    text: "The Meshery UI extension point found at `/ui/components/NavigatorExtension.js` allows Remote Providers to inject which type of UI component?"
+    text: "The Meshery UI extension point found at `/ui/components/layout/Navigator/NavigatorExtension.tsx` allows Remote Providers to inject which type of UI component?"
     type: "single-answer"
     marks: 2
     options:

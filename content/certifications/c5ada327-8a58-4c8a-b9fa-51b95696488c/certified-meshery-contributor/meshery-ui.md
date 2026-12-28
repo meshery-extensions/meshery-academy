@@ -154,7 +154,7 @@ questions:
       - id: "b"
         text: "npx playwright test"
       - id: "c"
-        text: "make ui-test"
+        text: "make run-ui-tests"
       - id: "d"
         text: "npm run e2e"
 
@@ -167,11 +167,11 @@ questions:
         text: "Node 18 LTS"
       - id: "b"
         text: "Node 20 LTS"
-        isCorrect: true
       - id: "c"
         text: "Node 16 LTS"
       - id: "d"
         text: "Node 22 LTS"
+        isCorrect: true
 
   - id: "q12"
     text: "Which command is used to install UI dependencies?"
@@ -321,7 +321,7 @@ questions:
       - id: "a"
         text: "npm run build"
       - id: "b"
-        text: "make generate-types"
+        text: "make generate-ts"
         isCorrect: true
       - id: "c"
         text: "make ui-setup"
@@ -334,10 +334,10 @@ questions:
     marks: 2
     options:
       - id: "a"
-        text: "npm install @meshery/schema"
-      - id: "b"
-        text: "npm install <path-to-schemas-repo>"
+        text: "npm install @meshery/schemas"
         isCorrect: true
+      - id: "b"
+        text: "npm install @layer5/schemas"
       - id: "c"
         text: "yarn add schemas"
       - id: "d"
@@ -685,7 +685,7 @@ questions:
     marks: 2
     options:
       - id: "a"
-        text: "Unit tests with Jest"
+        text: "Unit tests with Vitest"
         isCorrect: true
       - id: "b"
         text: "Integration tests with React Testing Library"

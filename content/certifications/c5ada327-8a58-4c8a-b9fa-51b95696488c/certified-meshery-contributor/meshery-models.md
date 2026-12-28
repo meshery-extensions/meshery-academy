@@ -282,19 +282,19 @@ questions:
     marks: 2                        
     options:                       
       - id: "a"
-        text: "mesheryctl exp relationship get"
+        text: "mesheryctl relationship get"
       - id: "b" 
-        text: "mesheryctl exp relationship view"
+        text: "mesheryctl relationship view"
       - id: "c"
-        text: "mesheryctl exp relationship search"
+        text: "mesheryctl relationship search"
         isCorrect: true
       - id: "d"
-        text: "mesheryctl exp relationship list"
+        text: "mesheryctl relationship list"
   - id: "q22"                       
     text: "Which flag can optionally be used with `mesheryctl model generate` to prevent the newly generated model definition from being automatically registered with Meshery Server?"
     type: "short-answer"                
     marks: 2
-    correctAnswer: "--register"
+    correctAnswer: "--skip-registration"
   - id: "q23"                       
     text: "Which primary Meshery CLI command category is dedicated to managing the fundamental building blocks used to represent and define the infrastructure under management?"
     type: "short-answer"                
@@ -355,51 +355,49 @@ questions:
       - id: "d"
         text: "telemetry"
   - id: "q30"
-    text: "Understanding of the vernacular of Meshery’s internal object model and discusses the difference between them. Which of the following is NOT one of these terms?"
+    text: "Which of the following is NOT one of the terms that Meshery’s internal object model uses to describe the lifecycle of an entity?"
     type: "multiple-answers"
     marks: 2
     options:
       - id: "a"
         text: "Schema"
-        isCorrect: true
       - id: "b"
         text: "Definition"
-        isCorrect: true
       - id: "c"
         text: "Declaration"
-        isCorrect: true
       - id: "d"
         text: "Instance"
-        isCorrect: true
       - id: "e"
         text: "Template"
+        isCorrect: true
       - id: "f"
         text: "Blueprint"
+        isCorrect: true
   - id: "q31"
-    text: "Which of the following is NOT a valid relationship type in Meshery Models?"
+    text: "Which of the following is NOT a valid relationship kind in Meshery Models?"
     type: "single-answer"
     marks: 2
     options:
       - id: "a"
         text: "Hierarchical"
       - id: "b"
-        text: "Associative"
+        text: "Edge"
       - id: "c"
         text: "Causal"
         isCorrect: true
       - id: "d"
-        text: "Dependency"
+        text: "Sibling"
   - id: "q32"
-    text: "Which of the following is NOT a valid relationship sub-type in Meshery Models?"
+    text: "Which of the following is NOT an established relationship sub-type in Meshery Models?"
     type: "single-answer"
     marks: 2
     options:
       - id: "a"
-        text: "One-to-One"
+        text: "Inventory"
       - id: "b"
-        text: "One-to-Many"
+        text: "Network"
       - id: "c"   
-        text: "Many-to-Many"
+        text: "Mount"
       - id: "d"
         text: "Many-to-One"
         isCorrect: true

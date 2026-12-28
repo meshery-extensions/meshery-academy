@@ -60,7 +60,7 @@ questions:
       - id: "b"
         text: "mesheryctl/commands/root.go"
       - id: "c"
-        text: "mesheryctl/internal/cli/root.go"
+        text: "mesheryctl/internal/cli/root/root.go"
         isCorrect: true
       - id: "d"
         text: "mesheryctl/pkg/utils/root.go"
@@ -485,7 +485,7 @@ questions:
       - id: "a"
         text: "It deletes the entire Meshery repository."
       - id: "b"
-        text: "It removes the compiled binary from the bin directory."
+        text: "It removes the compiled binary from the mesheryctl directory."
         isCorrect: true
       - id: "c"
         text: "It formats the Go source code."
@@ -506,7 +506,7 @@ questions:
       - id: "d"
         text: "Having at least 5 years of professional experience."
   - id: "q38"
-    text: "When you run ./bin/mesheryctl version on your local build, what are you verifying?"
+    text: "When you run ./mesheryctl version on your local build, what are you verifying?"
     type: "multiple-answers"
     marks: 2
     options:
@@ -551,11 +551,11 @@ questions:
         text: "Screenshots or recordings of the new functionality."
         isCorrect: true
   - id: "q41"
-    text: "mesheryctl can be installed on Linux, macOS, or Windows systems using methods like bash, Homebrew, or Scoop."
+    text: "In BATS, how do you check the exit status of the last command executed with run?"
     type: "single-answer"
     marks: 2
     options:
-      - id: "true"
+      - id: "a"
         text: "Using the $status variable."
         isCorrect: true
       - id: "b"
@@ -720,7 +720,7 @@ questions:
       - id: "a"
         text: "mesheryctl/internal/cli/experimental/newthing.go"
       - id: "b"
-        text: "mesheryctl/internal/cli/newthing.go"
+        text: "mesheryctl/internal/cli/root/experimental/newthing.go"
         isCorrect: true
       - id: "c"
         text: "mesheryctl/cmd/exp/newthing.go"
@@ -755,12 +755,12 @@ questions:
       - id: "d"
         text: "URI to a separate .txt file where the long description is stored."
   - id: "q57"
-    text: "Before running `make test-cli-e2e`, what must you ensure is available in your environment?"
+    text: "Before running `make e2e-no-build`, what must you ensure is available in your environment?"
     type: "single-answer"
     marks: 2
     options:
       - id: "a"
-        text: "A compiled mesheryctl binary in the bin directory."
+        text: "A compiled mesheryctl binary in the mesheryctl directory."
         isCorrect: true
       - id: "b"
         text: "A running Kubernetes cluster."
@@ -783,15 +783,15 @@ questions:
       - id: "d"
         text: "Idiomatic server-side Javascript structure"
   - id: "q59"
-    text: "Which two files are commonly sourced in BATS tests for mesheryctl to provide helper functions?"
+    text: "Which two files do the BATS tests for mesheryctl load to get helper libraries and shared constants?"
     type: "multiple-answers"
     marks: 2
     options:
       - id: "a"
-        text: "common.bash"
+        text: "bats_libraries.bash"
         isCorrect: true
       - id: "b"
-        text: "utils.bash"
+        text: "constants.bash"
         isCorrect: true
       - id: "c"
         text: "test.go"
@@ -944,7 +944,7 @@ questions:
       - id: "a"
         text: "Read directly from standard input with case-sensitivity enabled."
       - id: "b"
-        text: "Use a dedicated library like Survey for a better user experience."
+        text: "Use a dedicated library like promptui for a better user experience."
         isCorrect: true
       - id: "c"
         text: "Interactive input is not allowed in mesheryctl commands."
