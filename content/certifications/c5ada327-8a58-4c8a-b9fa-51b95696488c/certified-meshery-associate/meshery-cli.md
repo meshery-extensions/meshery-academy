@@ -51,16 +51,16 @@ questions:
       - id: "d"
         text: "--deploy-to"
   - id: "q4"
-    text: "How can you apply a Meshery pattern file?"
+    text: "How can you apply a Meshery design file?"
     type: "single-answer"
     marks: 2
     options:
       - id: "a"
-        text: "mesheryctl apply pattern -f <file-name>"
+        text: "mesheryctl apply design -f <file-name>"
       - id: "b"
-        text: "mesheryctl pattern -f <file-name> apply"
+        text: "mesheryctl design -f <file-name> apply"
       - id: "c"
-        text: "mesheryctl pattern apply -f <file-name>"
+        text: "mesheryctl design apply -f <file-name>"
         isCorrect: true
       - id: "d"
         text: "mesheryctl apply -f <file-name>"
@@ -75,7 +75,7 @@ questions:
         text: "Performs a series of pre-flight and post-flight checks on your environment to ensure Meshery is running correctly."
         isCorrect: true
       - id: "c"
-        text: "Checks the syntax of a Meshery pattern file."
+        text: "Checks the syntax of a Meshery design file."
       - id: "d"
         text: "Checks the status of the service meshes connected to Meshery."
   - id: "q6"
@@ -93,12 +93,12 @@ questions:
       - id: "d"
         text: "mesheryctl current-context"
   - id: "q7"
-    text: "Which command is used to see the list of available Meshery adapters?"
+    text: "Which command is used to check the status of your Meshery adapters?"
     type: "single-answer"
     marks: 2
     options:
       - id: "a"
-        text: "mesheryctl system adapter list"
+        text: "mesheryctl system check --adapters"
         isCorrect: true
       - id: "b"
         text: "mesheryctl adapter list"
@@ -177,17 +177,17 @@ questions:
       - id: "d"
         text: "mesheryctl info"
   - id: "q13"
-    text: "What is the purpose of the 'mesheryctl mesh' command?"
+    text: "What is the purpose of the 'mesheryctl adapter' command?"
     type: "single-answer"
     marks: 2
     options:
       - id: "a"
-        text: "To manage the Meshery application mesh."
+        text: "To install a new version of mesheryctl."
       - id: "b"
-        text: "To interact with and manage service meshes."
+        text: "To deploy, remove, and validate infrastructure through Meshery adapters."
         isCorrect: true
       - id: "c"
-        text: "To create a new mesh design in the terminal."
+        text: "To create a new design in the terminal."
       - id: "d"
         text: "To configure the network settings for Meshery."
   - id: "q14"
@@ -196,14 +196,14 @@ questions:
     marks: 2
     options:
       - id: "a"
-        text: "mesheryctl mesh validate --smi"
+        text: "mesheryctl adapter validate --spec smi"
         isCorrect: true
       - id: "b"
         text: "mesheryctl smi validate"
       - id: "c"
         text: "mesheryctl system validate --smi"
       - id: "d"
-        text: "mesheryctl mesh smi-validate"
+        text: "mesheryctl adapter smi-validate"
   - id: "q15"
     text: "What does the 'mesheryctl system dashboard' command do?"
     type: "single-answer"
@@ -255,7 +255,7 @@ questions:
         text: "mesheryctl <command> --help"
         isCorrect: true
       - id: "b"
-        text: "mesheryctl help <command>"
+        text: "mesheryctl <command> --manual"
       - id: "c"
         text: "mesheryctl <command> ?"
       - id: "d"
@@ -303,19 +303,19 @@ questions:
       - id: "d"
         text: "mesheryctl system remove"
   - id: "q22"
-    text: "Which command would you use to import a pattern from a URL?"
+    text: "Which command would you use to import a design from a URL?"
     type: "single-answer"
     marks: 2
     options:
       - id: "a"
-        text: "mesheryctl pattern apply -f <url>"
+        text: "mesheryctl design fetch -f <url>"
       - id: "b"
-        text: "mesheryctl import pattern -f <url>"
+        text: "mesheryctl import design -f <url>"
       - id: "c"
-        text: "mesheryctl pattern import -f <url>"
+        text: "mesheryctl design import -f <url>"
         isCorrect: true
       - id: "d"
-        text: "mesheryctl pattern fetch -f <url>"
+        text: "mesheryctl design get -f <url>"
   - id: "q23"
     text: "How do you list all available contexts?"
     type: "single-answer"
@@ -331,17 +331,17 @@ questions:
       - id: "d"
         text: "mesheryctl contexts"
   - id: "q24"
-    text: "What is the purpose of the 'mesheryctl system config' command?"
+    text: "What is the purpose of the 'mesheryctl connection create' command?"
     type: "single-answer"
     marks: 2
     options:
       - id: "a"
         text: "To configure the Meshery UI."
       - id: "b"
-        text: "To manage the configuration of the Meshery server and mesheryctl."
+        text: "To connect Meshery to a Kubernetes cluster, such as AKS, EKS, GKE, or Minikube."
         isCorrect: true
       - id: "c"
-        text: "To configure the service meshes connected to Meshery."
+        text: "To create a new mesheryctl context."
       - id: "d"
         text: "To display the current configuration of Meshery."
   - id: "q25"
@@ -356,7 +356,7 @@ questions:
       - id: "c"
         text: "mesheryctl auth token"
       - id: "d"
-        text: "mesheryctl system token"
+        text: "mesheryctl system token view"
         isCorrect: true
 
 ---
