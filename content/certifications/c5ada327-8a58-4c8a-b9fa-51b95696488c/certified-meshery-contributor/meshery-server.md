@@ -428,7 +428,7 @@ questions:
       - id: "a"
         text: "/graphql/handlers"
       - id: "b"
-        text: "/handlers/graphql"
+        text: "/server/internal/graphql"
         isCorrect: true
       - id: "c"
         text: "/api/gql"
@@ -538,7 +538,7 @@ questions:
       - id: "b"
         text: "Critical"
       - id: "c"
-        text: "Error"
+        text: "Fatal"
       - id: "d"
         text: "Trivial"
         isCorrect: true
@@ -777,9 +777,9 @@ questions:
     options:
       - id: "a"
         text: "True"
-        isCorrect: true
       - id: "b"
         text: "False"
+        isCorrect: true
   - id: "q58"
     text: "When logging an error, what is the recommended practice for handling MeshKit errors?"
     type: "single-answer"
@@ -806,7 +806,7 @@ questions:
         text: "`mesheryctl system start` runs Meshery as a set of one or more containers in Docker or in Kubernetes."
         isCorrect: true
       - id: "c"
-        text: "`make server` builds Meshery from source and runs it on your local machine."
+        text: "`make server` pulls the latest Meshery container image and runs it in Docker."
       - id: "d"
         text: "`mesheryctl system start` installs Meshery Operator on your Docker host."
   # - id: "q60"
